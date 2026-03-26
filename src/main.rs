@@ -18,9 +18,7 @@ async fn main() -> Result<()> {
         .with_ansi(false)
         .init();
 
-    let vault = std::env::args()
-        .nth(1)
-        .expect("Usage: brain <vault-name>");
+    let vault = std::env::args().nth(1).expect("Usage: brain <vault-name>");
 
     tracing::info!("Starting Brain MCP server for vault: {vault}");
 

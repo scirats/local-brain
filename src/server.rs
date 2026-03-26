@@ -9,7 +9,7 @@ use rmcp::{
 };
 
 use crate::cli::ObsidianCli;
-use crate::helpers::{success, ArgsBuilder, to_result};
+use crate::helpers::{ArgsBuilder, success, to_result};
 use crate::tools::{files::*, links::*, properties::*, search::*, tags::*, templates::*};
 
 #[derive(Clone)]
@@ -35,7 +35,10 @@ impl Brain {
 
     // ── Files ────────────────────────────────────────────────────────────
 
-    #[tool(name = "read_file", description = "Read a note's full content by name or path")]
+    #[tool(
+        name = "read_file",
+        description = "Read a note's full content by name or path"
+    )]
     async fn read_file(
         &self,
         Parameters(p): Parameters<FileTargetParams>,
@@ -69,7 +72,10 @@ impl Brain {
         Ok(success(output))
     }
 
-    #[tool(name = "list_files", description = "List files in the vault, optionally filtered by folder or extension")]
+    #[tool(
+        name = "list_files",
+        description = "List files in the vault, optionally filtered by folder or extension"
+    )]
     async fn list_files(
         &self,
         Parameters(p): Parameters<ListFilesParams>,
@@ -176,7 +182,10 @@ impl Brain {
         Ok(to_result(r))
     }
 
-    #[tool(name = "list_tags", description = "List all tags in the vault with optional counts")]
+    #[tool(
+        name = "list_tags",
+        description = "List all tags in the vault with optional counts"
+    )]
     async fn list_tags(
         &self,
         Parameters(p): Parameters<ListTagsParams>,
