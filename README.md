@@ -1,4 +1,4 @@
-# Brain
+# Local Brain
 
 MCP server that gives Claude read-only access to your Obsidian vault — your personal knowledge base.
 
@@ -117,4 +117,4 @@ The more structured your vault, the better Claude can find what it needs.
 
 ## License
 
-MIT
+[MIT](LICENSE)
